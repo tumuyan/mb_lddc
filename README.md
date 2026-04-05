@@ -2,11 +2,11 @@
 
 中文 | [English](./README_en.md)
 
-一个适用于 MusicBee 的桌面歌词插件，作为 [LDDC](https://github.com/chenmozhijin/LDDC) 主程序的客户端（需搭配 [LDDC](https://github.com/chenmozhijin/LDDC) 使用）
+一个适用于 MusicBee 的桌面歌词插件，需搭配主程序 [LDDC](https://github.com/chenmozhijin/LDDC) 使用。
 
 ## 安装
 
-1. 从 [Releases](https://github.com/chenmozhijin/foo_lddc/releases) 下载最新的 `mb_lddc.dll`
+1. 从 [Releases](https://github.com/tumuyan/mb_lddc/releases) 下载最新的 `mb_lddc.dll`
 2. 将 `mb_lddc.dll` 复制到 MusicBee 的插件目录（通常是 `MusicBee 安装目录\Plugins`）
 3. 重启 MusicBee
 4. 在 MusicBee 的 编辑 > 首选项 > 插件 中启用 mb\_lddc 插件 (通常默认启用）

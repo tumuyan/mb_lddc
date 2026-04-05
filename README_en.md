@@ -2,11 +2,11 @@
 
 [中文](./README.md) | English
 
-A desktop lyrics plugin for MusicBee that acts as a client for the [LDDC](https://github.com/chenmozhijin/LDDC) main program (requires [LDDC](https://github.com/chenmozhijin/LDDC) to work)
+A desktop lyrics plugin for MusicBee, requires the main program [LDDC](https://github.com/chenmozhijin/LDDC) to work.
 
 ## Installation
 
-1. Download the latest `mb_lddc.dll` from [Releases](https://github.com/chenmozhijin/foo_lddc/releases)
+1. Download the latest `mb_lddc.dll` from [Releases](https://github.com/tumuyan/mb_lddc/releases)
 2. Copy `mb_lddc.dll` to MusicBee's plugins directory (usually `MusicBee Installation Directory\Plugins`)
 3. Restart MusicBee
 4. Enable the mb_lddc plugin in MusicBee's Edit > Preferences > Plugins (usually enabled by default)
